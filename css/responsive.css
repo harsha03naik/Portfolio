@@ -1,0 +1,330 @@
+/* =========================
+LARGE LAPTOPS
+========================= */
+
+@media screen and (max-width: 1200px){
+
+    .hero-container{
+        grid-template-columns:1fr 400px;
+        gap:40px;
+    }
+
+    .hero h1{
+        font-size:3.5rem;
+    }
+
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .snapshot-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+TABLETS
+========================= */
+
+@media screen and (max-width: 992px){
+
+    .container{
+        width:92%;
+    }
+
+    .hero{
+        padding-top:140px;
+    }
+
+    .hero-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero-content{
+        order:2;
+    }
+
+    .hero-image{
+        order:1;
+    }
+
+    .hero-image img{
+        max-width:320px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero h2{
+        font-size:1.3rem;
+    }
+
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .projects-grid{
+        grid-template-columns:1fr;
+    }
+
+    .qa-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .security-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    #certificates-container{
+        grid-template-columns:1fr;
+    }
+
+    .navbar{
+        gap:15px;
+    }
+
+}
+
+/* =========================
+MOBILE NAVIGATION
+========================= */
+
+.mobile-menu-btn{
+    display:none;
+    font-size:1.8rem;
+    color:#00d4ff;
+    cursor:pointer;
+}
+
+/* =========================
+MOBILE DEVICES
+========================= */
+
+@media screen and (max-width: 768px){
+
+    section{
+        padding:80px 0;
+    }
+
+    .header .container{
+        position:relative;
+    }
+
+    .mobile-menu-btn{
+        display:block;
+    }
+
+    .navbar{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:#0b1023;
+        flex-direction:column;
+        padding:20px;
+        display:none;
+        border-top:1px solid rgba(255,255,255,.08);
+    }
+
+    .navbar.active{
+        display:flex;
+    }
+
+    .navbar a{
+        padding:12px 0;
+    }
+
+    .hero h1{
+        font-size:2.4rem;
+    }
+
+    .hero h2{
+        font-size:1.1rem;
+    }
+
+    .hero p{
+        font-size:.95rem;
+    }
+
+    .hero-image img{
+        max-width:260px;
+    }
+
+    .section-title{
+        font-size:2rem;
+        margin-bottom:40px;
+    }
+
+    .snapshot-grid{
+        grid-template-columns:1fr;
+    }
+
+    .skills-grid{
+        grid-template-columns:1fr;
+    }
+
+    .qa-grid{
+        grid-template-columns:1fr;
+    }
+
+    .security-grid{
+        grid-template-columns:1fr;
+    }
+
+    .project-card img{
+        height:220px;
+    }
+
+    .research-card{
+        padding:25px;
+    }
+
+    .research-card img{
+        max-width:100%;
+    }
+
+    .certificate-card img{
+        height:200px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        width:100%;
+        text-align:center;
+    }
+
+    #contactForm input,
+    #contactForm textarea{
+        font-size:.95rem;
+    }
+
+    footer{
+        padding:40px 0;
+    }
+
+}
+
+/* =========================
+SMALL MOBILE
+========================= */
+
+@media screen and (max-width: 480px){
+
+    .container{
+        width:94%;
+    }
+
+    .hero{
+        min-height:auto;
+        padding-top:120px;
+        padding-bottom:60px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+        line-height:1.2;
+    }
+
+    .hero h2{
+        font-size:1rem;
+    }
+
+    .availability{
+        font-size:.8rem;
+        padding:6px 14px;
+    }
+
+    .hero-image img{
+        max-width:220px;
+        border-radius:20px;
+    }
+
+    .section-title{
+        font-size:1.8rem;
+    }
+
+    .snapshot-card{
+        padding:25px;
+    }
+
+    .snapshot-card h3{
+        font-size:1.5rem;
+    }
+
+    .skill-box,
+    .qa-card,
+    .security-card{
+        padding:20px;
+    }
+
+    .project-card img{
+        height:180px;
+    }
+
+    .project-card h3{
+        font-size:1.1rem;
+    }
+
+    .project-card p{
+        font-size:.9rem;
+    }
+
+    .certificate-content h3{
+        font-size:1rem;
+    }
+
+    .certificate-content p{
+        font-size:.85rem;
+    }
+
+    #contactForm{
+        gap:15px;
+    }
+
+    #contactForm button{
+        padding:15px;
+    }
+
+    .social-links{
+        flex-direction:column;
+        gap:10px;
+    }
+
+}
+
+/* =========================
+ULTRA WIDE SCREENS
+========================= */
+
+@media screen and (min-width: 1600px){
+
+    .container{
+        max-width:1400px;
+    }
+
+    .hero h1{
+        font-size:5rem;
+    }
+
+    .hero h2{
+        font-size:2rem;
+    }
+
+    .section-title{
+        font-size:3.5rem;
+    }
+
+}
